@@ -1,29 +1,29 @@
 <h1 align="center">Hi 👋, I'm Marco Ponce</h1>
 
 <h3 align="center">
-AI Engineer • Application Security • Cybersecurity Consulting
+Application Security • Cybersecurity Consulting • AI Engineering
 </h3>
 
 <h2 align="center">💬 About Me</h2>
 
 <p>
-Hello! I'm Marco, a Computer Science graduate from Seton Hall University with a passion for technology, cybersecurity, AI, and building solutions that solve real-world problems.
+Hi, I'm Marco. I work where cybersecurity and AI meet: I secure AI systems for clients and build the tools that test them. I earned my B.S. in Computer Science at Seton Hall University and I'm now pursuing my <b>M.S. in Cybersecurity</b> there.
 </p>
 
 <p>
-My programming journey began at age 10, experimenting with code and making video games. That early curiosity grew into a passion for engineering high-performance software systems, AI pipelines, and security-focused applications.
+Today I'm a Cybersecurity Consulting Intern on the AI team at Arcova. I drove an AI platform to production on Azure behind Entra ID SSO, closed a SOC 2 gap by moving Claude on Vertex AI to keyless IAM-based access, and cut client research time by 95% with an agentic LangChain pipeline.
 </p>
 
 <p>
-Throughout my undergraduate career, I led backend development for multi-user platforms, built real-time APIs using LangChain and Redis, and deployed cloud-based infrastructure with Docker and Kubernetes. I also worked alongside professors on research published at ACM conferences and served as a Teaching Assistant and Research Assistant.
+Outside of client work, I build security tools for the AI era. My latest, Ember, is an offline AI security auditor: I trained four language models of my own to catch prompt injection aimed at AI agents and to review code for vulnerabilities, beating their base models by 11 to 29 points without client code ever leaving the machine. I've also co-authored two papers on behavioral risk forecasting and zero-trust key rotation at ACM conferences, and I'm a Claude Certified Architect.
 </p>
 
 <p>
-Today, I'm a Cybersecurity Consulting Intern at Arcova on the AI team, where I drove an AI platform to production on Azure behind Entra ID SSO, closed a SOC 2 gap by moving Claude on Vertex AI to IAM-based keyless access, and compressed client research time by 95% with an agentic LangChain pipeline.
+I started coding at 10 by making video games. That curiosity grew into software engineering roles at PirateShield, Nobile Tech and Reality AI, where I built real-time APIs, security services and cloud infrastructure, and it's the engineering background I bring to every security engagement.
 </p>
 
 <p>
-I'm currently pursuing my <b>M.S. in Cybersecurity at Seton Hall University</b> and am open to full-time <b>Application Security Engineer</b>, <b>Cybersecurity Consulting</b>, and <b>AI Engineer</b> roles.
+I'm open to full-time <b>Application Security Engineer</b>, <b>Cybersecurity Consulting</b> and <b>AI Engineer</b> roles.
 </p>
 
 <h2 align="center"> 🛠️ Languages & Tools </h2>
@@ -37,6 +37,8 @@ I'm currently pursuing my <b>M.S. in Cybersecurity at Seton Hall University</b> 
   <img src="https://img.shields.io/badge/Tools-React.js-informational?style=for-the-badge&logo=react&color=61DAFB" />
   <img src="https://img.shields.io/badge/Tools-Next.js-informational?style=for-the-badge&logo=next.js&color=000000" />
   <img src="https://img.shields.io/badge/Tools-FastAPI-informational?style=for-the-badge&logo=fastapi&color=009688" />
+  <img src="https://img.shields.io/badge/Tools-PyTorch-informational?style=for-the-badge&logo=pytorch&color=EE4C2C" />
+  <img src="https://img.shields.io/badge/Tools-Hugging%20Face-informational?style=for-the-badge&logo=huggingface&color=FFD21E" />
   <img src="https://img.shields.io/badge/Tools-LangChain-informational?style=for-the-badge&logo=chainlink&color=1C1C1C" />
   <img src="https://img.shields.io/badge/Tools-Git-informational?style=for-the-badge&logo=git&color=F05032" />
   <img src="https://img.shields.io/badge/Tools-Docker-informational?style=for-the-badge&logo=docker&color=2496ED" />
