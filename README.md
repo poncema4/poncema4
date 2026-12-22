@@ -7,23 +7,26 @@ Application Security • Cybersecurity Consulting • AI Engineering
 <h2 align="center">💬 About Me</h2>
 
 <p>
-Hi, I'm Marco. I work where cybersecurity and AI meet: I secure AI systems for clients and build the tools that test them. I earned my B.S. in Computer Science at Seton Hall University and I'm now pursuing my <b>M.S. in Cybersecurity</b> there.
+Hello! I'm Marco. I earned my bachelor's in Computer Science from Seton Hall University and I'm now pursuing my master's in Cybersecurity. I started coding at 10 by making video games, and today I focus on application security, cybersecurity consulting and AI.
 </p>
 
-<p>
-Today I'm a Cybersecurity Consulting Intern on the AI team at Arcova. I drove an AI platform to production on Azure behind Entra ID SSO, closed a SOC 2 gap by moving Claude on Vertex AI to keyless IAM-based access, and cut client research time by 95% with an agentic LangChain pipeline.
-</p>
+<p><b>Cybersecurity Consulting Intern, AI team at Arcova</b></p>
+<ul>
+  <li>Drove an AI platform to production on Azure behind Entra ID SSO</li>
+  <li>Closed a SOC 2 gap by moving Claude on Vertex AI to keyless IAM-based access</li>
+  <li>Cut client research time by 95% with an agentic LangChain pipeline</li>
+</ul>
+
+<p><b>Beyond work</b></p>
+<ul>
+  <li>Built Ember, my own offline AI security auditor that catches prompt injection and reviews code for vulnerabilities</li>
+  <li>Co-authored two ACM papers on behavioral risk forecasting and zero-trust key rotation</li>
+  <li>Claude Certified Architect (Anthropic)</li>
+  <li>Software engineering experience at PirateShield, Nobile Tech and Reality AI</li>
+</ul>
 
 <p>
-Outside of client work, I build security tools for the AI era. My latest, Ember, is an offline AI security auditor: I trained four language models of my own to catch prompt injection aimed at AI agents and to review code for vulnerabilities, beating their base models by 11 to 29 points without client code ever leaving the machine. I've also co-authored two papers on behavioral risk forecasting and zero-trust key rotation at ACM conferences, and I'm a Claude Certified Architect.
-</p>
-
-<p>
-I started coding at 10 by making video games. That curiosity grew into software engineering roles at PirateShield, Nobile Tech and Reality AI, where I built real-time APIs, security services and cloud infrastructure, and it's the engineering background I bring to every security engagement.
-</p>
-
-<p>
-I'm open to full-time <b>Application Security Engineer</b>, <b>Cybersecurity Consulting</b> and <b>AI Engineer</b> roles.
+Open to full-time <b>Application Security Engineer</b>, <b>Cybersecurity Consulting</b> and <b>AI Engineer</b> roles.
 </p>
 
 <h2 align="center"> 🛠️ Languages & Tools </h2>
