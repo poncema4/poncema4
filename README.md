@@ -25,10 +25,6 @@ Hello! I'm Marco. I earned my bachelor's in Computer Science from Seton Hall Uni
   <li>Software engineering experience at PirateShield, Nobile Tech and Reality AI</li>
 </ul>
 
-<p>
-Open to full-time <b>Application Security Engineer</b>, <b>Cybersecurity Consulting</b> and <b>AI Engineer</b> roles.
-</p>
-
 <h2 align="center"> 🛠️ Languages & Tools </h2>
 <p align="center">
   <img src="https://img.shields.io/badge/Code-Python-informational?style=for-the-badge&logo=python&color=3776AB" />
